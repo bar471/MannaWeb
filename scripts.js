@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // === Bagian Keranjang Belanja ===
+    //  Keranjang Belanja 
     const cartIcon = document.querySelector('.user-nav a[href="#"] img[alt="Cart"]');
     const cartSidebar = document.getElementById('cart-sidebar');
     const cartOverlay = document.getElementById('cart-overlay');
@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const successNotif = document.getElementById('notif-success');
     const whatsappIcon = document.querySelector('.whatsapp-float');
 
-    // === Bagian Wishlist ===
+    // Bagian Wishlist
     const wishlistIcon = document.getElementById('wishlist-icon');
     const wishlistSidebar = document.getElementById('wishlist-sidebar');
     const wishlistOverlay = document.getElementById('wishlist-overlay');
@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const wishlistContent = document.getElementById('wishlist-content');
     const wishlistNav = document.getElementById('wishlist-nav');
 
-    // === Bagian Modal Produk ===
+    //  Modal Produk 
     const modal = document.getElementById('productModal');
     const closeBtn = document.querySelector('.close-btn');
     const plusBtn = document.querySelector('.plus-btn');
@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let currentProductData = null;
     let selectedVariant = null;
 
-    // --- Fungsi Notifikasi ---
+    //Fungsi Notifikasi
     const showSuccessNotification = (message = 'Produk ditambahkan ke keranjang!', isSuccess = true) => {
         if (!successNotif) {
             console.error('Elemen notif-success tidak ditemukan.');
@@ -56,7 +56,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 2000);
     };
 
-    // --- Fungsi Keranjang ---
+    //Fungsi Keranjang
     const saveCart = () => {
         if (cart) {
             localStorage.setItem('cart', JSON.stringify(cart));
